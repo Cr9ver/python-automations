@@ -5,12 +5,6 @@ import requests
 
 urllib3.disable_warnings(NotOpenSSLWarning)
 
-"""
-This script does currency conversion through webscraping using beautiful soup
-To execute the
-"""
-
-
 
 def get_currency(in_currency, out_currency, amount):
     url = f'https://www.x-rates.com/calculator/?from={in_currency}&to={out_currency}&amount={amount}'
